@@ -1,0 +1,6 @@
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+.game-card__cover { aspect-ratio: 4 / 3; width: 100%; }

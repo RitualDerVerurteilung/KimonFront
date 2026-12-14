@@ -1,0 +1,14 @@
+# Запуск: docker compose up --build  ->  http://localhost:5173
+# API (проект KimonAPI) должен быть запущен отдельно и доступен из браузера по VITE_API_URL.
+name: kimon-front
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:3000}
+    image: kimon-front
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-5173}:80"

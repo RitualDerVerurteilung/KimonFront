@@ -1,0 +1,21 @@
+.game__layout {
+  display: grid;
+  grid-template-columns: minmax(220px, 340px) 1fr;
+  gap: 32px;
+  align-items: start;
+}
+.game__cover { width: 100%; aspect-ratio: 1; border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+.game__info h1 { margin-bottom: 12px; }
+.game__description { font-size: 1.05rem; margin: 16px 0 24px; max-width: 62ch; }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 0; }
+.facts div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; }
+.facts dt { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.facts dd { margin: 2px 0 0; font-weight: 600; }
+
+.add-form { max-width: 480px; }
+
+@media (max-width: 720px) {
+  .game__layout { grid-template-columns: 1fr; }
+  .game__cover { max-width: 320px; }
+}
